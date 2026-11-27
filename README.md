@@ -1,38 +1,22 @@
-### Hi there, I'm Icaro Carmona! 👋
+# Oi, eu sou o Icaro Carmona 👋
 
+Construo com IA em produção: agentes, Claude Code, MCP e pipelines de dados.
+Arquiteto de dados com 12+ anos de desenvolvimento.
 
-<!--
-**icarocarmona/icarocarmona** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📲 Conteúdo sobre IA pra devs: [@icaroalmeida.ai](https://instagram.com/icaroalmeida.ai) no Instagram · [LinkedIn](https://www.linkedin.com/in/icarocarmona/)
 
-Here are some ideas to get you started:
+## Veio do Instagram? Os links dos posts estão aqui
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+| Post | Repo |
+|---|---|
+| 10 repos pra editar vídeo com Claude Code | [claude-video-stack](https://github.com/icarocarmona/claude-video-stack) |
+| Motion com Claude | [motion-com-claude](https://github.com/icarocarmona/motion-com-claude) |
 
+## Stack
 
-- 🚵🏀🥋 I'm currently working at [GRUPO SBF](https://ri.gruposbf.com.br/)
--->
-
-<br />
+Python · SQL · Claude Code · MCP · Snowflake · dbt · Airflow · GCP
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-used-languages.vercel.app/icarocarmona?theme=dark">
-  <img alt="Most Used Languages'" src="https://github-used-languages.vercel.app/icarocarmona">
+  <img alt="Linguagens mais usadas" src="https://github-used-languages.vercel.app/icarocarmona">
 </picture>
-
-
-
-**📫 How to reach me:**
-
-<a href="https://www.linkedin.com/in/icarocarmona/">
-  <img align="left" alt="Icaro's LinkdeIN" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
-<a href="https://discord.gg/QnvMjjcC">
-  <img align="left" alt="Icaro's Discord" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/discord.svg" />
-</a>
